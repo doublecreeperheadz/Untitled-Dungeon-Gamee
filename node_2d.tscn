@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cm50pwut6rcx3"]
+
+[ext_resource type="PackedScene" uid="uid://iqrennk3rvgg" path="res://area_2d.tscn" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://di4yd8jawlxt4" path="res://potato-ammo.png" id="2_epypp"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Area2D" parent="." instance=ExtResource("1_0e48y")]
+position = Vector2(0, 0)
+scale = Vector2(0.08752417, -0.15912396)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(17, 12)
+texture = ExtResource("2_epypp")
